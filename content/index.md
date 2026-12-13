@@ -1,13 +1,13 @@
 ---
-title: Hearth & Bloom Wiki
-blurb: The player wiki for Hearth & Bloom, a cozy gardening game set in Kettle Harbor: plants, neighbors, recipes, places, the arcade and every number you need to plan.
+title: Garden World Wiki
+blurb: The player wiki for Garden World, a cozy gardening game set in Kettle Harbor: plants, neighbors, recipes, places, the arcade and every number you need to plan.
 ---
 <div class="hero" markdown="1">
 <div markdown="1">
 
-# Welcome to the Hearth & Bloom Wiki
+# Welcome to the Garden World Wiki
 
-**Hearth & Bloom** is a cozy gardening game set in **Kettle Harbor**, a small, far-off town on Kettle Bay. You grow living plants that ask for water and songs, sell what you pick at the Market, and slowly bring a sleepy coast back to life: a Tavern with an arcade, a Bakery, a Fishing Pier, a Lighthouse that calls ships home from far away, an Old Town across the river, a canoe trip up the Silverrun, and a dark old estate in the Black Forest.
+**Garden World** is a cozy gardening game set in **Kettle Harbor**, a small, far-off town on Kettle Bay. You grow living plants that ask for water and songs, sell what you pick at the Market, and slowly bring a sleepy coast back to life: a Tavern with an arcade, a Bakery, a Fishing Pier, a Lighthouse that calls ships home from far away, an Old Town across the river, a canoe trip up the Silverrun, and a dark old estate in the Black Forest.
 
 This wiki is for players who want to read more and **plan smarter**. Every number on it comes straight from the game's own data, and every picture is a real screenshot.
 

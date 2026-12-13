@@ -1,6 +1,6 @@
 ---
 title: Kitchen, Bakery & Cellar
-blurb: Every recipe, bake and wine in Hearth & Bloom, with ingredients, prices and how to learn them; plus honey and the Stillroom.
+blurb: Every recipe, bake and wine in Garden World, with ingredients, prices and how to learn them; plus honey and the Stillroom.
 ---
 # Kitchen, Bakery & Cellar
 

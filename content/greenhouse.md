@@ -1,6 +1,6 @@
 ---
 title: Greenhouse & budlings
-blurb: The greenhouse pots and table, and everything about budlings, Hearth & Bloom's little plant creatures.
+blurb: The greenhouse pots and table, and everything about budlings, Garden World's little plant creatures.
 ---
 # Greenhouse & budlings
 

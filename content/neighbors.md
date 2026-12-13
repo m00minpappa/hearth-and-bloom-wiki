@@ -1,6 +1,6 @@
 ---
 title: Neighbors & friendship
-blurb: Every neighbor in Hearth & Bloom with their favorite gifts, likes and dislikes, plus hearts, milestones and perks.
+blurb: Every neighbor in Garden World with their favorite gifts, likes and dislikes, plus hearts, milestones and perks.
 ---
 # Neighbors & friendship
 

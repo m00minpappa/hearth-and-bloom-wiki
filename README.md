@@ -1,6 +1,6 @@
-# Hearth & Bloom Wiki
+# Garden World Wiki
 
-The player wiki for **Hearth & Bloom**, live at https://m00minpappa.github.io/hearth-and-bloom-wiki/
+The player wiki for **Garden World**, live at https://gardenworld.io/ (GitHub Pages with a custom domain; the CNAME file holds it)
 
 Pages are written in `content/*.md` and built to static HTML by `tools/build.py`
 (tables, numbers and Almanac tips come from `data/game.json`; pictures live in `assets/img/`).

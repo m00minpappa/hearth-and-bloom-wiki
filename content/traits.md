@@ -1,6 +1,6 @@
 ---
 title: Plant traits
-blurb: The special traits of Hearth & Bloom's plants, from Soil Builders to Night Bloomers, and how to use them.
+blurb: The special traits of Garden World's plants, from Soil Builders to Night Bloomers, and how to use them.
 ---
 # Plant traits
 

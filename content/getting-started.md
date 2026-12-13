@@ -1,6 +1,6 @@
 ---
 title: Getting started
-blurb: A walkthrough of your first day in Hearth & Bloom.
+blurb: A walkthrough of your first day in Garden World.
 ---
 # Getting started
 
