@@ -1,6 +1,6 @@
 ---
 title: Strategy guide
-blurb: How to grow coins and levels fast in Hearth & Bloom: what to plant, when to tend, where to sell, and what to buy first.
+blurb: How to grow coins and levels fast in Garden World: what to plant, when to tend, where to sell, and what to buy first.
 ---
 # Strategy guide
 

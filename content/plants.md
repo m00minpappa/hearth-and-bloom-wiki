@@ -1,10 +1,10 @@
 ---
 title: Plants
-blurb: Every plant in Hearth & Bloom with its level, seasons, seed price, sale price, grow time, needs and trait.
+blurb: Every plant in Garden World with its level, seasons, seed price, sale price, grow time, needs and trait.
 ---
 # Plants
 
-Hearth & Bloom has well over a hundred things you can grow, catch and pick. This page lists them all, straight from the game's data. Click any column heading to sort.
+Garden World has well over a hundred things you can grow, catch and pick. This page lists them all, straight from the game's data. Click any column heading to sort.
 
 - **Sells for (★)** is the price of a ★ Common bloom at a normal day's demand. Multiply by **1.3** for Fine, **1.7** for Prize, **2.5** for Radiant and **5** for Golden. Out of season it sells for 25% more. See [Selling & the economy](market.html).
 - **Grows in** is minutes of play from seed to bloom (three equal stages). Out of season it's 1.6× longer.

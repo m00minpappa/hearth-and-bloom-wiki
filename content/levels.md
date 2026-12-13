@@ -1,6 +1,6 @@
 ---
 title: Levels, badges & collections
-blurb: All 20 Garden Levels in Hearth & Bloom with their XP, milestones, new seeds and features, plus badges and collections.
+blurb: All 20 Garden Levels in Garden World with their XP, milestones, new seeds and features, plus badges and collections.
 ---
 # Levels, badges & collections
 

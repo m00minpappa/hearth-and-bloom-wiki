@@ -1,6 +1,6 @@
 ---
 title: Shops & upgrades
-blurb: Every upgrade, bed, plot and place you can buy in Hearth & Bloom, with its price and level.
+blurb: Every upgrade, bed, plot and place you can buy in Garden World, with its price and level.
 ---
 # Shops & upgrades
 
