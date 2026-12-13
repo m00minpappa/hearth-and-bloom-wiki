@@ -1,6 +1,6 @@
 ---
 title: Gardening basics
-blurb: How mood, quality, soil, timing, companions, Golden blooms and every other garden mechanic in Hearth & Bloom works, with the exact numbers.
+blurb: How mood, quality, soil, timing, companions, Golden blooms and every other garden mechanic in Garden World works, with the exact numbers.
 ---
 # Gardening basics
 

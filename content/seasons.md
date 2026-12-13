@@ -1,6 +1,6 @@
 ---
 title: Seasons, weather & time
-blurb: How time works in Hearth & Bloom: day length, night, seasons, weather odds, frost, the moon, and what happens while you're away.
+blurb: How time works in Garden World: day length, night, seasons, weather odds, frost, the moon, and what happens while you're away.
 ---
 # Seasons, weather & time
 

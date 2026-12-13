@@ -1,6 +1,6 @@
 ---
 title: Breeding & colors
-blurb: How to breed new flower colors, rare colors and patterns in Hearth & Bloom, true strains, and the Pollen Brush.
+blurb: How to breed new flower colors, rare colors and patterns in Garden World, true strains, and the Pollen Brush.
 ---
 # Breeding & colors
 

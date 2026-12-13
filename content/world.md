@@ -4,7 +4,7 @@ blurb: The map of Kettle Harbor: the coast you swipe along, the river inland, an
 ---
 # The world
 
-Hearth & Bloom is set in **Kettle Harbor**, a small, remote town on Kettle Bay, somewhere a lot like coastal Alaska with gentle seasons. The neighbors are talking animals, and the Fair Folk live in the woods.
+Garden World is set in **Kettle Harbor**, a small, remote town on Kettle Bay, somewhere a lot like coastal Alaska with gentle seasons. The neighbors are talking animals, and the Fair Folk live in the woods.
 
 ## The coast
 

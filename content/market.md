@@ -1,6 +1,6 @@
 ---
 title: Selling & the economy
-blurb: How prices work in Hearth & Bloom: quality, demand, crazes, supply shocks, fairs, requests, futures, bouquets and the pantry.
+blurb: How prices work in Garden World: quality, demand, crazes, supply shocks, fairs, requests, futures, bouquets and the pantry.
 ---
 # Selling & the economy
 

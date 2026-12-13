@@ -22,7 +22,5 @@ for f in os.listdir(A):
     b = f[:-5]
     if f.startswith(("critter-", "fae-tansy", "fae-iris", "fae-hesper")) and f.endswith(".webp"): n += put(b, "folk/" + b.replace("critter-", ""), 256)
     elif f.startswith(("wine-", "item-", "upgrade-", "pet-", "keep-")) and f.endswith(".webp"): n += put(b, "icons/" + b, 128)
-im = Image.open(os.path.join(A, "ui-wm-a-chunky.webp")).convert("RGBA"); im.thumbnail((900, 200), Image.LANCZOS); im.save(os.path.join(out, "wordmark.webp"), "WEBP", quality=90)
-im = Image.open(os.path.join(A, "launch-6.webp")).convert("RGBA")
-im.resize((192, 192), Image.LANCZOS).save(os.path.join(out, "icon-192.png")); im.resize((48, 48), Image.LANCZOS).save(os.path.join(out, "favicon.png"))
+# The wordmark, icon and favicon are drawn by tools/wordmark.py (Garden World logo).
 print("pictures:", n)

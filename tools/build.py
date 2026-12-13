@@ -1,4 +1,4 @@
-"""Builds the Hearth & Bloom wiki: content/*.md + data/game.json -> *.html at the repo root (GitHub Pages serves it).
+"""Builds the Garden World wiki: content/*.md + data/game.json -> *.html at the repo root (GitHub Pages serves it).
 
 Pages are Markdown with a little front matter (title, blurb) and macros in double braces:
   {{shot name "caption"}}        a screenshot from assets/img/shots/<name>.webp
