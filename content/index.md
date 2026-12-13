@@ -27,6 +27,7 @@ This wiki is for players who want to read more and **plan smarter**. Every numbe
 <a class="card" href="neighbors.html"><span class="e">🦔</span><b>Neighbors</b><span>Who loves what, hearts and milestones.</span></a>
 <a class="card" href="kitchen.html"><span class="e">🍲</span><b>Kitchen, Bakery & Cellar</b><span>Every recipe, bake and wine.</span></a>
 <a class="card" href="world.html"><span class="e">🗺️</span><b>The world</b><span>The coast of Kettle Harbor, stop by stop.</span></a>
+<a class="card" href="collectibles.html"><span class="e">🃏</span><b>Collectibles</b><span>Sulky cards, moths, stars, records and more.</span></a>
 <a class="card" href="arcade.html"><span class="e">🕹️</span><b>The Arcade</b><span>Backyard Pinball, Last Orders, Slugfest and more.</span></a>
 </div>
 

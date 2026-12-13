@@ -33,6 +33,7 @@ NAV = [
                 ("wildwood", "Wildwood & the fair folk"), ("old-town", "Old Town"), ("river", "Up the Silverrun"),
                 ("black-forest", "The Black Forest")]),
     ("Outdoors", [("fishing", "Fishing, crabs & salmon"), ("panning", "Gold panning & stones")]),
+    ("Collecting", [("collectibles", "Collectibles")]),
     ("Play", [("arcade", "The Arcade"), ("bandstand", "Bandstand & festivals"), ("puzzles", "Puzzles & the Gazette")]),
 ]
 
@@ -532,6 +533,70 @@ def plant_value():
         prize = s["base"] * 1.7 * picks - s["seed"]
         rows.append([pl(i), s.get("lvl", "–"), g, coin(round(fine)), coin(round(prize)), num(round(prize / g * 60)), num(round(prize / (taps * picks)))])
     return table(["Plant", "Level", "Minutes to bloom", "Profit at ★★ Fine", "Profit at ★★★ Prize", "Prize coins / hour of plot", "Prize coins / tap"], rows)
+
+# ---- collectibles -------------------------------------------------------------------------------------------------
+def cimg(name, alt=""):
+    p = f"assets/img/collect/{name}.webp"
+    return f'<img src="{p}" alt="{esc(alt)}" loading="lazy">' if img_exists(p) else ""
+def gallery(items, cls="gal"):
+    """items: (picture html, title, small text)"""
+    return f'<div class="{cls}">' + "".join(f'<figure>{p}<figcaption><b>{t}</b>{"<span>" + s + "</span>" if s else ""}</figcaption></figure>' for p, t, s in items) + "</div>"
+@tbl
+def sulky_gallery():
+    ks = [f[11:-5] for f in sorted(os.listdir(os.path.join(HERE, "assets/img/collect"))) if f.startswith("sulky-rare-")]
+    items = []
+    for k in ks:
+        items.append((cimg("sulky-rare-" + k, name(k)), esc(name(k)), "Rare, gold foil"))
+        if img_exists(f"assets/img/collect/sulky-ultra-{k}.webp"): items.append((cimg("sulky-ultra-" + k, name(k)), esc(name(k)), "Ultra-rare, full foil"))
+    return gallery(items[:8], "gal cards4")
+@tbl
+def sulky_odds():
+    S = T["SULKY"]
+    return table(["Pack", "Cards", "Rare (gold) chance per card", "Ultra-rare (full foil) chance per card", "Spares Glint swaps for a missing card"],
+                 [[coin(S["pack"]), S["size"], pct(S["rare"]), f'{S["ultra"] * 100:.1f}%', S["trade"]]])
+@tbl
+def moth_gallery():
+    items = []
+    for k, m in T["MOTHS"].items():
+        items.append((cimg("moth-" + k, m["name"]), esc(m["name"]), f'<i>{esc(m["sci"])}</i> · {esc(m["span"])}<br>{esc(m["facts"][0])}'))
+    return gallery(items, "gal wide")
+@tbl
+def records():
+    items = [(cimg("record-sleeve-" + k, r["title"]), esc(r["title"]), f'Its ultra-rare pressing: {esc(T["EDITIONS"][r["edition"]]["name"])}') for k, r in T["RECORDS"].items()]
+    return gallery(items)
+@tbl
+def pressings():
+    items = [(cimg("record-disc-" + k, e["name"]), esc(e["name"]), esc(e["rarity"])) for k, e in T["EDITIONS"].items()]
+    return gallery(items, "gal small")
+@tbl
+def shy_ones():
+    reach = {"marsh": "Reed Marsh", "riffles": "Salmon Riffles", "beaver": "Beaver Pond"}
+    items = [(cimg("shy-" + k, s["name"]), f'{esc(s["name"])}', f'{esc(s["kind"])} · {reach.get(s["reach"], s["reach"])}<br><i>{esc(s["spot"])}</i>') for k, s in T["SHY"].items()]
+    return gallery(items)
+@tbl
+def palace():
+    return gallery([(cimg("find-" + p["id"], p["name"]), esc(p["name"]), esc(p["said"])) for p in T["PALACE"]], "gal small")
+@tbl
+def keepsakes():
+    area = {"hall": "Hall", "conservatory": "Conservatory", "music": "Music room", "attic": "Attic", "vault": "Wine vault", "grounds": "Grounds"}
+    return table(["Keepsake", "Found in", "What it says"], [[f'<b>{esc(k["name"])}</b>', area.get(k["area"], k["area"]), esc(k["says"])] for k in T["KEEPSAKES"].values()])
+@tbl
+def gadgets():
+    P = T["PARTS"]
+    rows = []
+    for k, g in T["GADGETS"].items():
+        parts = ", ".join(f'{n}× {esc(P[p]["name"])}' for p, n in g["parts"].items() if p in P)
+        rows.append([f'{cimg("gadget-" + k, g["name"]).replace("<img", "<img class=ico")}<b>{esc(g["name"])}</b>', (coin(g["buy"]) if g.get("buy") else "Found by " + esc(g.get("from", "–"))), parts, coin(g["fee"]), esc(g["does"])])
+    return table(["Gadget", "Broken, from", "Parts", "Mending fee", "What it does"], rows)
+@tbl
+def parts():
+    return gallery([(cimg("part-" + k, p["name"]), esc(p["name"]), "From " + esc(p["where"])) for k, p in T["PARTS"].items()], "gal small")
+@tbl
+def collections_keeps():
+    return gallery([(cimg(c["keep"]["art"], c["keep"]["name"]), f'{esc(c["name"])}: {esc(c["keep"]["name"])}', esc(c["keep"]["perk"])) for c in T["COLLECTIONS"]], "gal small")
+@tbl
+def badge_gallery():
+    return gallery([(cimg("badge-" + b["id"], b["name"]), esc(b["name"]), f'{num(b["xp"])} XP') for b in T["BADGES"]], "gal small")
 
 # ---- macros & rendering ------------------------------------------------------------------------------------------
 SHOT_SIZES = {}
