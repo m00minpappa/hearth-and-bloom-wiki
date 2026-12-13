@@ -22,7 +22,10 @@ for f in os.listdir(A):
     b = f[:-5]
     if f.startswith(("critter-", "fae-tansy", "fae-iris", "fae-hesper")) and f.endswith(".webp"): n += put(b, "folk/" + b.replace("critter-", ""), 256)
     elif f.startswith(("wine-", "item-", "upgrade-", "pet-", "keep-")) and f.endswith(".webp"): n += put(b, "icons/" + b, 128)
-im = Image.open(os.path.join(A, "ui-wm-a-chunky.webp")).convert("RGBA"); im.thumbnail((900, 200), Image.LANCZOS); im.save(os.path.join(out, "wordmark.webp"), "WEBP", quality=90)
+# the Garden World wordmark (2026-12-13): the flat one-line render from the loading-screen animation, if the checkout has it
+WM = os.path.join(A, "..", "art-in", "anim", "gardenworld-v3", "wordmark", "wm-flat.png")
+if os.path.exists(WM):
+    im = Image.open(WM).convert("RGBA"); im = im.crop(im.getbbox()); im.thumbnail((900, 200), Image.LANCZOS); im.save(os.path.join(out, "wordmark.webp"), "WEBP", quality=90)
 im = Image.open(os.path.join(A, "launch-6.webp")).convert("RGBA")
 im.resize((192, 192), Image.LANCZOS).save(os.path.join(out, "icon-192.png")); im.resize((48, 48), Image.LANCZOS).save(os.path.join(out, "favicon.png"))
 print("pictures:", n)
