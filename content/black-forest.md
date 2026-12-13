@@ -4,7 +4,7 @@ blurb: The Spencer estate (every room's price and effect), the Gloaming Garden, 
 ---
 # The Black Forest
 
-At the east end of the coast, dark old pines and a manor house nobody has lived in for years. The gates are chained. **Old Toad** has lived here longer than anyone: at **6 hearts** with him, he gives you the keys.
+At the east end of the coast, dark old pines and a manor house nobody has lived in for years. The gates are chained. **Old Toad** has lived here longer than anyone: at **6 hearts** with him, he gives you the keys. Behind them, under the pines, waits a garden that only grows in the dark.
 
 {{shots coast-forest|The Black Forest coast-forest-night|At night}}
 

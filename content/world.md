@@ -6,6 +6,8 @@ blurb: The map of Kettle Harbor: the coast you swipe along, the river inland, an
 
 Garden World is set in **Kettle Harbor**, a small, remote town on Kettle Bay, somewhere a lot like coastal Alaska with gentle seasons. The neighbors are talking animals, and the Fair Folk live in the woods.
 
+Every stop on the map has a garden of some kind: your own beds, the Orchard, the Walled Garden, the Gloaming Garden, and more taking root. That's the idea behind the name. The world is one big garden, and it keeps spreading as you travel farther, up the Silverrun in Chapter 2 and, one day, across the sea to the merchants' homelands in Chapter 3.
+
 ## The coast
 
 The world is one long strip of coastline. **Swipe left and right** to walk along it, and **pull** to peek at the next stop before you let go. Tap a building or a place to go in.
@@ -22,7 +24,7 @@ The world is one long strip of coastline. **Swipe left and right** to walk along
 
 ## Inland: up the river
 
-From Old Town, **swipe up** to open the river map. The **Silverrun** runs down from the Long White Glacier through three reaches you can paddle up by canoe. See [The river](river.html).
+From Old Town, **swipe up** to open the river map. The **Silverrun** runs down from the Silverhead Glacier through three reaches you can paddle up by canoe. See [The river](river.html).
 
 {{shot upriver "The river map"}}
 

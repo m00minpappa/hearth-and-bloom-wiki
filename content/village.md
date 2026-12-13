@@ -4,7 +4,7 @@ blurb: Restoring Kettle Harbor's Village Square: every project's level, price an
 ---
 # The Village Square
 
-When you arrive, most of the Village Square is boarded up. Only the **Market** is open. Restoring the rest is the backbone of the early and middle game: each project costs coins and a list of goods, and each opens something new.
+When you arrive, most of the Village Square is boarded up. Only the **Market** is open. Restoring the rest is the backbone of the early and middle game: each project costs coins and a list of goods, and each opens something new. Even the Square has room to bloom once the town wakes up.
 
 {{shots coast-village|The Square, restored coast-village-night|At night}}
 

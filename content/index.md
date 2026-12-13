@@ -9,6 +9,8 @@ blurb: The player wiki for Garden World, a cozy gardening game set in Kettle Har
 
 **Garden World** is a cozy gardening game set in **Kettle Harbor**, a small, far-off town on Kettle Bay. You grow living plants that ask for water and songs, sell what you pick at the Market, and slowly bring a sleepy coast back to life: a Tavern with an arcade, a Bakery, a Fishing Pier, a Lighthouse that calls ships home from far away, an Old Town across the river, a canoe trip up the Silverrun, and a dark old estate in the Black Forest.
 
+Why *Garden World*? Because the garden doesn't stop at your fence. Every place you reach grows something of its own, from the Orchard in the Meadowlands to the Walled Garden in Old Town and the Gloaming Garden under the Black Forest pines, and the world keeps growing the farther you go.
+
 This wiki is for players who want to read more and **plan smarter**. Every number on it comes straight from the game's own data, and every picture is a real screenshot.
 
 </div>
