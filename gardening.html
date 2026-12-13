@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gardening basics · Hearth &amp; Bloom Wiki</title>
+<meta name="description" content="How mood, quality, soil, timing, companions, Golden blooms and every other garden mechanic in Hearth &amp; Bloom works, with the exact numbers.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/wiki.css">
+</head>
+<body data-page="gardening">
+<header class="top">
+  <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+  <a class="brand" href="index.html"><img src="assets/img/wordmark.webp" alt="Hearth &amp; Bloom"><span>Wiki</span></a>
+  <div class="search"><input id="q" type="search" placeholder="Search the wiki…" autocomplete="off"><div id="results"></div></div>
+</header>
+<div class="wrap">
+  <nav class="side"><div class="ng"><div class="ngh">Start here</div><a href="index.html">Home</a><a href="getting-started.html">Getting started</a><a href="strategy.html">Strategy & optimizing</a></div><div class="ng"><div class="ngh">The garden</div><a href="gardening.html" class=on>Gardening basics</a><a href="plants.html">Plants</a><a href="traits.html">Plant traits</a><a href="breeding.html">Breeding & colors</a><a href="seasons.html">Seasons, weather & time</a></div><div class="ng"><div class="ngh">Money & progress</div><a href="market.html">Selling & the economy</a><a href="shop.html">Shops & upgrades</a><a href="levels.html">Levels, badges & collections</a></div><div class="ng"><div class="ngh">People</div><a href="neighbors.html">Neighbors & friendship</a><a href="ships.html">Merchant ships</a></div><div class="ng"><div class="ngh">Home & hearth</div><a href="kitchen.html">Kitchen, Bakery & Cellar</a><a href="greenhouse.html">Greenhouse & budlings</a></div><div class="ng"><div class="ngh">Places</div><a href="world.html">The world</a><a href="village.html">Village Square</a><a href="pond.html">The Duck Pond</a><a href="orchard.html">The Orchard</a><a href="wildwood.html">Wildwood & the fair folk</a><a href="old-town.html">Old Town</a><a href="river.html">Up the Silverrun</a><a href="black-forest.html">The Black Forest</a></div><div class="ng"><div class="ngh">Outdoors</div><a href="fishing.html">Fishing, crabs & salmon</a><a href="panning.html">Gold panning & stones</a></div><div class="ng"><div class="ngh">Play</div><a href="arcade.html">The Arcade</a><a href="bandstand.html">Bandstand & festivals</a><a href="puzzles.html">Puzzles & the Gazette</a></div></nav>
+  <main>
+    <article>
+<h1 id="gardening-basics">Gardening basics<a class="headerlink" href="#gardening-basics" title="Permanent link">#</a></h1>
+<p>Everything in your garden comes down to one number: a plant's <strong>mood</strong> (0 to 100). Mood rises when you tend it promptly and falls when you're late; the mood it has when it <strong>blooms</strong> sets its quality, and quality sets its price, its chance of a bumper crop, and how much it counts for requests, festivals and cooking.</p>
+<figure class="shot"><a href="assets/img/shots/garden-summer.webp"><img src="assets/img/shots/garden-summer.webp" alt="Blooms show their stars; the little bubbles are needs waiting for you" loading="lazy"></a><figcaption>Blooms show their stars; the little bubbles are needs waiting for you</figcaption></figure>
+
+<h2 id="how-a-plant-grows">How a plant grows<a class="headerlink" href="#how-a-plant-grows" title="Permanent link">#</a></h2>
+<p>Every plant has three growing stages and a bloom. It asks for its first need the moment it's planted. Its <strong>grow time</strong> on the <a href="plants.html">Plants</a> page is the time from seed to bloom, split evenly over the three stages. At the start of each stage it asks for one thing, and <strong>it doesn't grow on until you've tended it</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Need</th>
+<th>What you do</th>
+<th>Done for you by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>💧 Water</td>
+<td>Tap the plant</td>
+<td>Rain, the Sprinkler (outdoors), a grown budling (greenhouse)</td>
+</tr>
+<tr>
+<td>🎵 Song</td>
+<td>Tap the plant (worth 2 more mood than water)</td>
+<td>Wind Chimes (outdoors), a grown budling (greenhouse)</td>
+</tr>
+<tr>
+<td>🥅 Skim</td>
+<td>Pond plants only</td>
+<td>Nothing: always by hand</td>
+</tr>
+<tr>
+<td>🌼 Pollinate</td>
+<td>Vanilla Orchid and Dragon Fruit</td>
+<td>Dusk the bat pollinates night bloomers and Dragon Fruit outdoors after dark</td>
+</tr>
+</tbody>
+</table>
+<p>Gadgets and rain tend a need as if you were <strong>5 minutes late</strong> (+3 mood), so tending by hand while you're playing is still best.</p>
+<h2 id="mood-and-quality">Mood and quality<a class="headerlink" href="#mood-and-quality" title="Permanent link">#</a></h2>
+<div class="tw"><table class="data small sortable"><thead><tr><th>Quality</th><th>Mood at bloom</th><th>Price</th><th>Chance of a bumper crop</th></tr></thead><tbody><tr><td><b>★ Common</b></td><td>0+</td><td>×1</td><td>8%</td></tr><tr><td><b>★★ Fine</b></td><td>45+</td><td>×1.3</td><td>15%</td></tr><tr><td><b>★★★ Prize</b></td><td>70+</td><td>×1.7</td><td>25%</td></tr><tr><td><b>✦ Radiant</b></td><td>92+</td><td>×2.5</td><td>35%</td></tr><tr><td><b>✦✦ Golden</b></td><td>3% of in-season blooms</td><td>×5</td><td>35%</td></tr></tbody></table></div>
+
+<p>A seedling starts at a mood set by the soil it was planted in, then every tend changes it:</p>
+<table>
+<thead>
+<tr>
+<th>Tended within</th>
+<th>Mood</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 minutes</td>
+<td><strong>+8</strong></td>
+</tr>
+<tr>
+<td>10 minutes</td>
+<td><strong>+3</strong></td>
+</tr>
+<tr>
+<td>later</td>
+<td><strong>−1 for every 2 minutes</strong> waited (at most −15)</td>
+</tr>
+<tr>
+<td>a song, any time</td>
+<td>+2 more</td>
+</tr>
+<tr>
+<td>beside a <a href="#companion-planting">companion</a></td>
+<td>+2 more (+4 with Basil next to it)</td>
+</tr>
+<tr>
+<td>a night bloomer, after dark</td>
+<td>+6 more</td>
+</tr>
+</tbody>
+</table>
+<p>"Minutes" are real minutes of play: <strong>waiting only counts while you're watching the game</strong>. Close the app and a plant waiting on you simply waits.</p>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Perfect Timing</div><p>A fresh bloom sparkles for 3 minutes. Harvest it while it sparkles and it goes up one quality step, up to Radiant.</p><p>Checking in right as blooms open is the cheapest quality boost in the game.</p></aside>
+
+<div class="callout">Lush soil starts a seedling at 70 mood, already Prize. Answer all three of its needs within 2 minutes (+8 each, and +2 more for every song) and it reaches 94: <b>Radiant</b>. If you were a little slow, pick it while it sparkles to win the step back.</div>
+
+<h2 id="soil">Soil<a class="headerlink" href="#soil" title="Permanent link">#</a></h2>
+<div class="tw"><table class="data small sortable"><thead><tr><th>Soil</th><th>Seedling's starting mood</th></tr></thead><tbody><tr><td>– Bare</td><td>can't plant</td></tr><tr><td>★ Basic</td><td>50</td></tr><tr><td>★★ Rich</td><td>60</td></tr><tr><td>★★★ Lush</td><td>70</td></tr></tbody></table></div>
+
+<p>Fertilizer comes from the Garden Shop, the Compost Bin (one bag every 15 minutes, every 8 with the bigger bin), the daily Gazette puzzles and lots of gifts. <strong>Amendments</strong> feed the soil like fertilizer and leave an effect for the next plant:</p>
+<div class="tw"><table class="data sortable"><thead><tr><th>Amendment</th><th>Soil levels</th><th>Also</th></tr></thead><tbody><tr><td><b>Fertilizer</b></td><td>1</td><td>Feeds the soil one level.</td></tr><tr><td><img class="ico" src="assets/img/icons/item-compost.webp" alt="" loading="lazy"><b>Compost</b></td><td>1</td><td>Feeds the soil one level; plants grow 20% faster.</td></tr><tr><td><img class="ico" src="assets/img/icons/item-bonemeal.webp" alt="" loading="lazy"><b>Bone Meal</b></td><td>1</td><td>Feeds the soil one level; seedlings start happier (+10).</td></tr><tr><td><img class="ico" src="assets/img/icons/item-peat.webp" alt="" loading="lazy"><b>Peat</b></td><td>1</td><td>Feeds the soil one level; out-of-season plants grow as if in season.</td></tr><tr><td><img class="ico" src="assets/img/icons/item-richfert.webp" alt="" loading="lazy"><b>Rich Fertilizer</b></td><td>3</td><td>One scoop makes the soil as rich as it gets.</td></tr><tr><td><b>Mystery Bottle</b></td><td>1</td><td>Golden and faintly warm. Nobody says what it does.</td></tr><tr><td><img class="ico" src="assets/img/icons/item-fishmeal.webp" alt="" loading="lazy"><b>Fish Emulsion</b></td><td>2</td><td>Made at the Pier from a fish. Feeds the soil two levels.</td></tr><tr><td><img class="ico" src="assets/img/icons/item-slowfert.webp" alt="" loading="lazy"><b>Slow-Release Fertilizer</b></td><td>1</td><td>Feeds the soil one level and keeps it fed for two more plantings.</td></tr></tbody></table></div>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Soil Amendments</div><p>Amendments feed the soil like fertilizer and leave an effect behind for the next plant. The star color tells you which: gold is plain, green is Compost, pink is Bone Meal, and blue is Peat.</p><p>Compost makes every stage grow 20% faster. Bone Meal starts the seedling 10 mood happier. Peat lets an out-of-season plant grow as if it were in season, at full speed and full quality.</p><p>Effects stack: a plot fed Compost and Peat gets both. Mix them at the Potting Bench from garden scraps.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: The Potting Bench</div><p>Every harvest leaves garden scraps (Prize and better leave two). At the Garden Shop&#x27;s Potting Bench, scraps become Compost (3), Peat (4), or Bone Meal (5).</p></aside>
+
+<h2 id="companion-planting">Companion planting<a class="headerlink" href="#companion-planting" title="Permanent link">#</a></h2>
+<p>Some plants grow better side by side (beside, above or below, in the same bed). Every need you tend for a plant with a companion gives <strong>+2 mood</strong>, and little hearts float above it. Discovering pairs is the milestone for Level 5. <strong>Basil</strong> doubles the bonus of every plant beside it.</p>
+<div class="tw"><table class="data small sortable"><thead><tr><th>Plant</th><th>Grows well beside</th></tr></thead><tbody><tr><td><a class="pl" href="plants.html#carrot"><img class="ico" src="assets/img/icons/plant-carrot.webp" alt="Carrot" loading="lazy">Carrot</a></td><td><a class="pl" href="plants.html#lettuce"><img class="ico" src="assets/img/icons/plant-lettuce.webp" alt="Lettuce" loading="lazy">Lettuce</a></td></tr><tr><td><a class="pl" href="plants.html#corn"><img class="ico" src="assets/img/icons/plant-corn.webp" alt="Corn" loading="lazy">Corn</a></td><td><a class="pl" href="plants.html#greenbean"><img class="ico" src="assets/img/icons/plant-greenbean.webp" alt="Green Bean" loading="lazy">Green Bean</a></td></tr><tr><td><a class="pl" href="plants.html#corn"><img class="ico" src="assets/img/icons/plant-corn.webp" alt="Corn" loading="lazy">Corn</a></td><td><a class="pl" href="plants.html#pumpkinpal"><img class="ico" src="assets/img/icons/plant-pumpkinpal.webp" alt="Pumpkin" loading="lazy">Pumpkin</a></td></tr><tr><td><a class="pl" href="plants.html#greenbean"><img class="ico" src="assets/img/icons/plant-greenbean.webp" alt="Green Bean" loading="lazy">Green Bean</a></td><td><a class="pl" href="plants.html#pumpkinpal"><img class="ico" src="assets/img/icons/plant-pumpkinpal.webp" alt="Pumpkin" loading="lazy">Pumpkin</a></td></tr><tr><td><a class="pl" href="plants.html#tomatot"><img class="ico" src="assets/img/icons/plant-tomatot.webp" alt="Tomato" loading="lazy">Tomato</a></td><td><a class="pl" href="plants.html#lavender"><img class="ico" src="assets/img/icons/plant-lavender.webp" alt="Lavender" loading="lazy">Lavender</a></td></tr><tr><td><a class="pl" href="plants.html#strawberry"><img class="ico" src="assets/img/icons/plant-strawberry.webp" alt="Strawberry" loading="lazy">Strawberry</a></td><td><a class="pl" href="plants.html#lettuce"><img class="ico" src="assets/img/icons/plant-lettuce.webp" alt="Lettuce" loading="lazy">Lettuce</a></td></tr><tr><td><a class="pl" href="plants.html#potato"><img class="ico" src="assets/img/icons/plant-potato.webp" alt="Potato" loading="lazy">Potato</a></td><td><a class="pl" href="plants.html#cabbage"><img class="ico" src="assets/img/icons/plant-cabbage.webp" alt="Cabbage" loading="lazy">Cabbage</a></td></tr><tr><td><a class="pl" href="plants.html#beamer"><img class="ico" src="assets/img/icons/plant-beamer.webp" alt="Sunflower" loading="lazy">Sunflower</a></td><td><a class="pl" href="plants.html#corn"><img class="ico" src="assets/img/icons/plant-corn.webp" alt="Corn" loading="lazy">Corn</a></td></tr><tr><td><a class="pl" href="plants.html#tulip"><img class="ico" src="assets/img/icons/plant-tulip.webp" alt="Tulip" loading="lazy">Tulip</a></td><td><a class="pl" href="plants.html#lavender"><img class="ico" src="assets/img/icons/plant-lavender.webp" alt="Lavender" loading="lazy">Lavender</a></td></tr><tr><td><a class="pl" href="plants.html#rootle"><img class="ico" src="assets/img/icons/plant-rootle.webp" alt="Radish" loading="lazy">Radish</a></td><td><a class="pl" href="plants.html#lettuce"><img class="ico" src="assets/img/icons/plant-lettuce.webp" alt="Lettuce" loading="lazy">Lettuce</a></td></tr><tr><td><a class="pl" href="plants.html#chili"><img class="ico" src="assets/img/icons/plant-chili.webp" alt="Chili Pepper" loading="lazy">Chili Pepper</a></td><td><a class="pl" href="plants.html#tomatot"><img class="ico" src="assets/img/icons/plant-tomatot.webp" alt="Tomato" loading="lazy">Tomato</a></td></tr><tr><td><a class="pl" href="plants.html#mint"><img class="ico" src="assets/img/icons/plant-mint.webp" alt="Mint" loading="lazy">Mint</a></td><td><a class="pl" href="plants.html#cabbage"><img class="ico" src="assets/img/icons/plant-cabbage.webp" alt="Cabbage" loading="lazy">Cabbage</a></td></tr><tr><td><a class="pl" href="plants.html#rhubarb"><img class="ico" src="assets/img/icons/plant-rhubarb.webp" alt="Rhubarb" loading="lazy">Rhubarb</a></td><td><a class="pl" href="plants.html#strawberry"><img class="ico" src="assets/img/icons/plant-strawberry.webp" alt="Strawberry" loading="lazy">Strawberry</a></td></tr><tr><td><a class="pl" href="plants.html#clover"><img class="ico" src="assets/img/icons/plant-clover.webp" alt="Clover" loading="lazy">Clover</a></td><td><a class="pl" href="plants.html#carrot"><img class="ico" src="assets/img/icons/plant-carrot.webp" alt="Carrot" loading="lazy">Carrot</a></td></tr><tr><td><a class="pl" href="plants.html#giantpumpkin"><img class="ico" src="assets/img/icons/plant-giantpumpkin.webp" alt="Giant Pumpkin" loading="lazy">Giant Pumpkin</a></td><td><a class="pl" href="plants.html#corn"><img class="ico" src="assets/img/icons/plant-corn.webp" alt="Corn" loading="lazy">Corn</a></td></tr><tr><td><a class="pl" href="plants.html#basil"><img class="ico" src="assets/img/icons/plant-basil.webp" alt="Basil" loading="lazy">Basil</a></td><td><a class="pl" href="plants.html#tomatot"><img class="ico" src="assets/img/icons/plant-tomatot.webp" alt="Tomato" loading="lazy">Tomato</a></td></tr><tr><td><a class="pl" href="plants.html#pea"><img class="ico" src="assets/img/icons/plant-pea.webp" alt="Pea" loading="lazy">Pea</a></td><td><a class="pl" href="plants.html#carrot"><img class="ico" src="assets/img/icons/plant-carrot.webp" alt="Carrot" loading="lazy">Carrot</a></td></tr><tr><td><a class="pl" href="plants.html#marigold"><img class="ico" src="assets/img/icons/plant-marigold.webp" alt="Marigold" loading="lazy">Marigold</a></td><td><a class="pl" href="plants.html#cucumber"><img class="ico" src="assets/img/icons/plant-cucumber.webp" alt="Cucumber" loading="lazy">Cucumber</a></td></tr><tr><td><a class="pl" href="plants.html#beebalm"><img class="ico" src="assets/img/icons/plant-beebalm.webp" alt="Bee Balm" loading="lazy">Bee Balm</a></td><td><a class="pl" href="plants.html#kale"><img class="ico" src="assets/img/icons/plant-kale.webp" alt="Kale" loading="lazy">Kale</a></td></tr><tr><td><a class="pl" href="plants.html#sweetpotato"><img class="ico" src="assets/img/icons/plant-sweetpotato.webp" alt="Sweet Potato" loading="lazy">Sweet Potato</a></td><td><a class="pl" href="plants.html#greenbean"><img class="ico" src="assets/img/icons/plant-greenbean.webp" alt="Green Bean" loading="lazy">Green Bean</a></td></tr></tbody></table></div>
+
+<h2 id="timing-tricks">Timing tricks<a class="headerlink" href="#timing-tricks" title="Permanent link">#</a></h2>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Morning Dew</div><p>The first time you look at your garden each day, the dew gives every growing plant in your beds +2 mood. A quick morning visit is free mood.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Tending Combos</div><p>Tend needs within 4 seconds of each other to build a combo. Each tend in a combo adds extra mood, up to +4. Line up your thirsty plants and go down the row.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Pruning</div><p>Pruning and staking once per stage gives +6 mood, but that stage takes 30% longer. Worth it when a plant is close to the next quality step.</p></aside>
+
+<h2 id="bumper-crops-golden-blooms-and-seeds">Bumper crops, Golden blooms and seeds<a class="headerlink" href="#bumper-crops-golden-blooms-and-seeds" title="Permanent link">#</a></h2>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Bumper Crops</div><p>A harvest can give two, or now and then three. Better quality means better odds: a Common harvest has an 8% chance of a second one, Fine 15%, Prize 25%, and Radiant 35%.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Golden Blooms</div><p>Each in-season bloom has about a 3% chance of coming up Golden, worth 5× a Common bloom. Out-of-season plants never do, so in-season planting is where the jackpots are.</p><p>A Bee Balm beside a plant doubles its chance, and so do koi for pond plants. Hedgie&#x27;s Elixir in the soil makes the next bloom there Golden for sure, and the fair folk sometimes promise one.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Cross-Pollination</div><p>Harvesting a bloom while a different kind is blooming next to it has a 25% chance of giving you an heirloom seed of one of the two.</p><p>Heirloom seeds start 12 mood happier than shop seeds. Let neighbors bloom together, then harvest them one after the other. With a beehive, the bees make it 5% likelier.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Saving Seeds</div><p>Every harvest has a 1 in 10 chance of dropping a seed of its own into your pouch. Mushrooms grow from spores, so they don&#x27;t. Bred colors drop their own colored seed.</p><p>The Seed Mill from the Garden Shop turns a harvested plant from your pantry into seeds: a 60% chance of 2, a 27% chance of 3, a 10% chance of 4, or a 3% chance of 5. It&#x27;s the way to more of a plant whose seeds the shop doesn&#x27;t sell. Golden blooms aren&#x27;t milled.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Mastery</div><p>Grow any plant to bloom 100 times and you master it for good: from then on it starts 10 mood happier and grows 10% faster. Each plant&#x27;s Almanac card shows how close you are.</p></aside>
+
+<h2 id="seasons-and-weather-in-the-garden">Seasons and weather in the garden<a class="headerlink" href="#seasons-and-weather-in-the-garden" title="Permanent link">#</a></h2>
+<p>Each plant has its seasons (the colored dots on <a href="plants.html">Plants</a>). Out of season it grows <strong>1.6× slower</strong> and can't bloom better than <strong>Fine</strong>, but out-of-season produce sells for <strong>25% more</strong>. Peat in the soil, a greenhouse pot, or the Puzzle Patch lifts both limits. More on <a href="seasons.html">Seasons, weather &amp; time</a>.</p>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Weather</div><p>Rain waters every thirsty plant outdoors (not the pots under glass, and it can&#x27;t skim the pond). A heatwave makes thirsty plants lose mood twice as fast, so check in more. Frost costs uncovered out-of-season plants 8 mood overnight: tap a plant and cover it.</p><p>Tap the season chip or the day dial to see today&#x27;s weather. A Weather Vane from the Garden Shop adds tomorrow&#x27;s to that card.</p></aside>
+
+<h2 id="a-garden-that-waits">A garden that waits<a class="headerlink" href="#a-garden-that-waits" title="Permanent link">#</a></h2>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: A Garden That Waits</div><p>While the app is closed or in the background, your garden keeps growing only until every plant is waiting on you: asking for water or a song, or bloomed and ready to pick. Then time stops, and the day, the season, and the weather hold right where they are.</p><p>Nothing is lost by being away, but nothing gains either. Tend a need before you leave and that plant keeps growing toward its next one. A Sprinkler and Wind Chimes tend needs outdoors on their own (a grown budling helps in the greenhouse), so a garden with both keeps going until everything blooms, except plants waiting to be pollinated or skimmed.</p></aside>
+
+<h2 id="garden-visitors">Garden visitors<a class="headerlink" href="#garden-visitors" title="Permanent link">#</a></h2>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Garden Visitors</div><p>While you&#x27;re watching your garden, little visitors come and sit on your plants: a frog on a rainy day, a moth at night, a butterfly among your flowers. Each has its time and its favorite plants; the Animals book in the Library says when.</p><p>Tap one to say hello. It&#x27;s added to your Almanac, and the plant it sat on gets a little happier.</p></aside>
+
+<div class="tw"><table class="data small sortable"><thead><tr><th>Visitor</th><th>When it comes</th></tr></thead><tbody><tr><td><img class="ico" src="assets/img/icons/visitor-ladybug.webp" alt="" loading="lazy"><b>Ladybug</b></td><td>Comes by day when three or more plants are in bloom.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-butterfly.webp" alt="" loading="lazy"><b>Butterfly</b></td><td>Comes on spring and summer days, to three different flowers in bloom.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-bumblebee.webp" alt="" loading="lazy"><b>Bumblebee</b></td><td>Comes by day to Bee Balm, Lavender, Sunflowers, or Dandelions in bloom.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-hummingbird.webp" alt="" loading="lazy"><b>Hummingbird</b></td><td>Comes on summer days to Foxglove or Bee Balm in bloom.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-frog.webp" alt="" loading="lazy"><b>Frog</b></td><td>Comes on rainy days.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-snail.webp" alt="" loading="lazy"><b>Snail</b></td><td>Comes on rainy days, for something leafy.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-caterpillar.webp" alt="" loading="lazy"><b>Caterpillar</b></td><td>Comes in spring and summer to Cabbage, Kale, or Carrots.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-moth.webp" alt="" loading="lazy"><b>Moth</b></td><td>Comes at night to a flower that opens in the dark.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-firefly.webp" alt="" loading="lazy"><b>Firefly</b></td><td>Comes on summer nights.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-robin.webp" alt="" loading="lazy"><b>Robin</b></td><td>Comes on spring mornings, looking for worms.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-squirrel.webp" alt="" loading="lazy"><b>Squirrel</b></td><td>Comes in fall for Corn, Peanuts, or Pumpkins.</td></tr><tr><td><img class="ico" src="assets/img/icons/visitor-cardinal.webp" alt="" loading="lazy"><b>Cardinal</b></td><td>Comes in winter to Holly.</td></tr></tbody></table></div>
+
+<p>Meeting all twelve completes the <strong>Garden Visitors</strong> collection, whose keepsake, the Bird Feeder, makes visitors come twice as often.</p>
+    </article>
+    <footer>Hearth &amp; Bloom player wiki. Numbers come straight from the game's own data (the December 2026 build); pictures are real in-game screenshots. Spoilers for the late game are tucked into fold-outs.</footer>
+  </main>
+  <aside class="toc"><div class="toc">
+<ul>
+<li><a href="#how-a-plant-grows">How a plant grows</a></li>
+<li><a href="#mood-and-quality">Mood and quality</a></li>
+<li><a href="#soil">Soil</a></li>
+<li><a href="#companion-planting">Companion planting</a></li>
+<li><a href="#timing-tricks">Timing tricks</a></li>
+<li><a href="#bumper-crops-golden-blooms-and-seeds">Bumper crops, Golden blooms and seeds</a></li>
+<li><a href="#seasons-and-weather-in-the-garden">Seasons and weather in the garden</a></li>
+<li><a href="#a-garden-that-waits">A garden that waits</a></li>
+<li><a href="#garden-visitors">Garden visitors</a></li>
+</ul>
+</div>
+</aside>
+</div>
+<script src="assets/wiki.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selling &amp; the economy · Hearth &amp; Bloom Wiki</title>
+<meta name="description" content="How prices work in Hearth &amp; Bloom: quality, demand, crazes, supply shocks, fairs, requests, futures, bouquets and the pantry.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/wiki.css">
+</head>
+<body data-page="market">
+<header class="top">
+  <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+  <a class="brand" href="index.html"><img src="assets/img/wordmark.webp" alt="Hearth &amp; Bloom"><span>Wiki</span></a>
+  <div class="search"><input id="q" type="search" placeholder="Search the wiki…" autocomplete="off"><div id="results"></div></div>
+</header>
+<div class="wrap">
+  <nav class="side"><div class="ng"><div class="ngh">Start here</div><a href="index.html">Home</a><a href="getting-started.html">Getting started</a><a href="strategy.html">Strategy & optimizing</a></div><div class="ng"><div class="ngh">The garden</div><a href="gardening.html">Gardening basics</a><a href="plants.html">Plants</a><a href="traits.html">Plant traits</a><a href="breeding.html">Breeding & colors</a><a href="seasons.html">Seasons, weather & time</a></div><div class="ng"><div class="ngh">Money & progress</div><a href="market.html" class=on>Selling & the economy</a><a href="shop.html">Shops & upgrades</a><a href="levels.html">Levels, badges & collections</a></div><div class="ng"><div class="ngh">People</div><a href="neighbors.html">Neighbors & friendship</a><a href="ships.html">Merchant ships</a></div><div class="ng"><div class="ngh">Home & hearth</div><a href="kitchen.html">Kitchen, Bakery & Cellar</a><a href="greenhouse.html">Greenhouse & budlings</a></div><div class="ng"><div class="ngh">Places</div><a href="world.html">The world</a><a href="village.html">Village Square</a><a href="pond.html">The Duck Pond</a><a href="orchard.html">The Orchard</a><a href="wildwood.html">Wildwood & the fair folk</a><a href="old-town.html">Old Town</a><a href="river.html">Up the Silverrun</a><a href="black-forest.html">The Black Forest</a></div><div class="ng"><div class="ngh">Outdoors</div><a href="fishing.html">Fishing, crabs & salmon</a><a href="panning.html">Gold panning & stones</a></div><div class="ng"><div class="ngh">Play</div><a href="arcade.html">The Arcade</a><a href="bandstand.html">Bandstand & festivals</a><a href="puzzles.html">Puzzles & the Gazette</a></div></nav>
+  <main>
+    <article>
+<h1 id="selling-the-economy">Selling &amp; the economy<a class="headerlink" href="#selling-the-economy" title="Permanent link">#</a></h1>
+<p>Coins come from many places, but the <strong>Market</strong> on the Village Square is the heart of it. Its stall has four parts: the <strong>notice board</strong> (orders and requests), the <strong>chalkboard</strong> (today's prices, crazes and news), the <strong>scale</strong> (sell) and the <strong>shelf</strong> (honey, dishes, wine, Stillroom bottles and bakes).</p>
+<div class="shots"><figure class="shot"><a href="assets/img/shots/p-market.webp"><img src="assets/img/shots/p-market.webp" alt="The Market" loading="lazy"></a><figcaption>The Market</figcaption></figure><figure class="shot"><a href="assets/img/shots/c-market-prices.webp"><img src="assets/img/shots/c-market-prices.webp" alt="The chalkboard: today&#x27;s prices" loading="lazy"></a><figcaption>The chalkboard: today&#x27;s prices</figcaption></figure></div>
+
+<h2 id="the-price-of-a-bloom">The price of a bloom<a class="headerlink" href="#the-price-of-a-bloom" title="Permanent link">#</a></h2>
+<p>A bloom's price is:</p>
+<blockquote>
+<p><strong>base price × quality × demand × craze × season × fair × shocks</strong></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Base price</td>
+<td>the "Sells for (★)" column on <a href="plants.html">Plants</a></td>
+</tr>
+<tr>
+<td>Quality</td>
+<td>★ ×1, ★★ ×1.3, ★★★ ×1.7, ✦ ×2.5, ✦✦ Golden ×5</td>
+</tr>
+<tr>
+<td>Demand</td>
+<td>between ×0.55 and ×1.6. Every one you sell lowers it by 0.06; each morning it drifts back a fifth of the way to ×1, give or take a little</td>
+</tr>
+<tr>
+<td>Craze</td>
+<td>×1.6 for the plant "everyone wants today" (about one day in five)</td>
+</tr>
+<tr>
+<td>Out of season</td>
+<td>×1.25</td>
+</tr>
+<tr>
+<td>Seasonal fair</td>
+<td>×1.3 for the season's three fair plants (announced a season ahead)</td>
+</tr>
+<tr>
+<td>Supply shock</td>
+<td>×2 or ×0.6 for three days (a 15% chance a day)</td>
+</tr>
+<tr>
+<td>Print Shop flyer</td>
+<td>a boost of its own while it's posted</td>
+</tr>
+</tbody>
+</table>
+<p>Today's pick (the <strong>basket</strong>) sells at full price. At the end of the day the basket is put away in the <strong>pantry</strong>, and stored produce sells for <strong>15% less</strong>.</p>
+<p>Every sale also earns <strong>experience</strong>: a third of the base price, plus a quarter more for each quality step.</p>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Supply and Demand</div><p>Every sale floods the market a little and drops that plant&#x27;s price; it recovers about a fifth of the way each day. Spread your sales across plants and days.</p><p>When everyone wants a plant (a craze), it sells for 60% more that day. Supply shocks from other towns can double a price, or cut it, for three days.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Seasonal Fairs</div><p>Each season&#x27;s fair pays 30% more for three plants, and next season&#x27;s fair is announced in advance. Plant for the next fair before the season turns.</p></aside>
+
+<div class="callout">Demand is the real limit on income. Selling 10 of one plant in a day drops its price by 0.6 (to about half). Grow a spread of plants and sell a few of each, and check the chalkboard for crazes and fairs before you plant.</div>
+
+<h2 id="basket-and-pantry">Basket and pantry<a class="headerlink" href="#basket-and-pantry" title="Permanent link">#</a></h2>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Basket &amp; Pantry</div><p>What you pick goes in your basket (60 spaces): today&#x27;s pick, at full price at the Market. At the end of the day it&#x27;s put away in the pantry (100 spaces), where it sells for 15% less. Once the basket&#x27;s full, harvests go straight to the pantry.</p><p>Cooking, orders, the cellar, and everything else take from the pantry first, so today&#x27;s pick stays fresh for selling. Bigger Basket and Bigger Pantry are in the Garden Shop.</p></aside>
+
+<div class="tw"><table class="data small sortable"><thead><tr><th>Size</th><th>Price</th></tr></thead><tbody><tr><td>Basket (20 spaces)</td><td>start</td></tr><tr><td>Basket (40 spaces)</td><td><span class="coin">3,000</span></td></tr><tr><td>Basket (60 spaces)</td><td><span class="coin">8,000</span></td></tr><tr><td>Pantry (40 spaces)</td><td>start</td></tr><tr><td>Pantry (60 spaces)</td><td><span class="coin">2,000</span></td></tr><tr><td>Pantry (80 spaces)</td><td><span class="coin">6,000</span></td></tr><tr><td>Pantry (100 spaces)</td><td><span class="coin">16,000</span></td></tr></tbody></table></div>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: The Compost Heap</div><p>When the pantry is full, nothing waits: the plainest, oldest produce goes to the compost heap to make room, and every 5 make a bag of Compost (it feeds the soil and speeds growth).</p><p>Golden blooms, today&#x27;s pick, and anything an order is counting on never go to the heap. Sell or cook what you&#x27;d rather keep.</p></aside>
+
+<h2 id="requests">Requests<a class="headerlink" href="#requests" title="Permanent link">#</a></h2>
+<p>From Level 2, neighbors pin requests to the Market's notice board: so many of a plant, at least so good, within a few days. <strong>Requests pay far better than the scale.</strong> A request pays:</p>
+<blockquote>
+<p><strong>base price × its minimum quality × 2 for each one asked for</strong>, plus 10% for each one after the first, ×1.6 out of season, plus <strong>4% for every heart</strong> you have with that neighbor (and <strong>25% more</strong> for one of their favorites).</p>
+</blockquote>
+<p>Up to three requests stand at once (four from Level 5), and filling one also earns half again the usual experience and fills that neighbor's hearts. See <a href="neighbors.html">Neighbors</a> for who wants what.</p>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Neighbors</div><p>Filling a neighbor&#x27;s request fills their hearts (up to 10), and so do gifts: see each neighbor&#x27;s card under Animals in the Almanac. Each heart makes their requests pay 4% more, and their favorite plants pay 25% more on top.</p><p>Some neighbors have habits. Hazel is in a hurry and pays well for speed, Bramwell orders in bulk and gives you longer, and Russet only takes your better produce and pays for it.</p></aside>
+
+<h2 id="other-ways-to-sell">Other ways to sell<a class="headerlink" href="#other-ways-to-sell" title="Permanent link">#</a></h2>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: The Traveling Merchant</div><p>The merchant pays 35% more than the Market, but pays the next day. Good for anything you don&#x27;t need coins for right away.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Visitors</div><p>Neighbors sometimes stop by while you&#x27;re playing, offering to buy something at 50% over the Market or bringing seeds. Friends drop by to trade, too. They don&#x27;t stay long, so tap them in the top bar.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Futures Contracts</div><p>A contract locks in a price for a delivery by a date. You pay a 10% deposit up front and get it back when you deliver; miss the date and it&#x27;s gone.</p><p>Sign for plants already growing, or ones whose season is about to start.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Bouquets</div><p>Now and then a neighbor asks the Market for a bouquet: for an occasion, in some colors, of so many flowers. Pick flowers from your pantry.</p><p>Each occasion comes in colors that suit it (an apology in soft or cool colors, never fiery ones), and a neighbor only asks for what you could bring: at least one flower you have, are growing, or can buy fits both the occasion and the colors.</p><p>One star if at least half fit the occasion, one if every color is right, one if every flower fits. Each star adds 35% to what the flowers would sell for, and two or more win a heart. Every flower&#x27;s meaning and color shows as you pick.</p></aside>
+
+<aside class="almanac"><div class="alm-h">📖 The Almanac: Letters to Post</div><p>Now and then a neighbor pins a letter on the Post Office&#x27;s board: they&#x27;d like something from your garden posted to someone far away. It might be a plant you&#x27;ve grown (Fine or better), jars of honey, dishes from your kitchen, or pieces from the Bakery.</p><p>Post it within 3 days and they pay 50% more than the Market would for what went in the parcel, and warm to you. The plainest of what you have goes first.</p></aside>
+
+<p>Merchant ships pay <strong>twice</strong> the Market for the things on their manifest: see <a href="ships.html">Merchant ships</a>. The <a href="kitchen.html#the-bakery">Bakery</a>, <a href="kitchen.html#the-stillroom">Stillroom</a> and <a href="kitchen.html#the-cellar">Cellar</a> have orders of their own.</p>
+<h2 id="other-coins">Other coins<a class="headerlink" href="#other-coins" title="Permanent link">#</a></h2>
+<aside class="almanac"><div class="alm-h">📖 The Almanac: The Wishing Fountain</div><p>Once a day, toss a coin in the fountain on the Village Square and make a wish. It always gives a little back: coins (more as your Garden Level rises), a bag of fertilizer, or now and then a seed that&#x27;s in season.</p></aside>
+
+<ul>
+<li><strong>The arcade:</strong> every game pays prizes for its first 3 rounds a day, from one shared <strong>prize jar</strong> that holds <strong>250 coins for every Garden Level</strong> a day. See <a href="arcade.html">The Arcade</a>.</li>
+<li><strong>The Bandstand:</strong> the crowd tips your first 3 songs a day (double on festival day).</li>
+<li><strong>Gold panning:</strong> Glint and Cobble buy your gold and stones. See <a href="panning.html">Gold panning</a>.</li>
+</ul>
+<h2 id="where-coins-go">Where coins go<a class="headerlink" href="#where-coins-go" title="Permanent link">#</a></h2>
+<p>The <a href="shop.html">Shops &amp; upgrades</a> page lists every price: seeds, gadgets, beds, places and restorations.</p>
+    </article>
+    <footer>Hearth &amp; Bloom player wiki. Numbers come straight from the game's own data (the December 2026 build); pictures are real in-game screenshots. Spoilers for the late game are tucked into fold-outs.</footer>
+  </main>
+  <aside class="toc"><div class="toc">
+<ul>
+<li><a href="#the-price-of-a-bloom">The price of a bloom</a></li>
+<li><a href="#basket-and-pantry">Basket and pantry</a></li>
+<li><a href="#requests">Requests</a></li>
+<li><a href="#other-ways-to-sell">Other ways to sell</a></li>
+<li><a href="#other-coins">Other coins</a></li>
+<li><a href="#where-coins-go">Where coins go</a></li>
+</ul>
+</div>
+</aside>
+</div>
+<script src="assets/wiki.js"></script>
+</body>
+</html>
